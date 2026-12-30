@@ -1,188 +1,165 @@
-
 # Hi 👋, I'm Dharani Devullapally
 
-<h3 align="center">Artificial Intelligence & Machine Learning Engineer</h3>
+\<h3 align="center">Aspiring Data Analyst | Python | SQL | Excel | Power BI\</h3>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:6A11CB&height=250&section=header&text=Dharani%20Devullapally&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:6A11CB&height=250&section=header&text=Dharani%20Devullapally&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=40](https://capsule-render.vercel.app/api?type=waving\&color=0:0A66C2,100:6A11CB\&height=250\&section=header\&text=Dharani%20Devullapally\&fontSize=45\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=40)"/>
+\</p>
 
 ---
 
 ## 🚀 About Me
 
-🎓 B.Tech in Computer Science & Engineering (Artificial Intelligence & Machine Learning)
+🎓 B.Tech in Computer Science and Engineering
 
 🏫 Nalla Narasimha Reddy Group of Institutions, Hyderabad
 
-🤖 Passionate about Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI
+📊 Interested in Data Analytics, Business Intelligence, and Data-Driven Decision Making.
 
-☁️ Skilled in Microsoft Azure Cloud Technologies
+🐍 Working with Python, Pandas, and NumPy for data analysis.
 
-💻 Experienced in Python Development, Web Development, and AI Solutions
+📈 Exploring data visualization and dashboard development using Excel and Power BI.
+
+🗄️ Practicing SQL and database querying to extract meaningful insights from data.
 
 🌱 Currently Learning:
-- Large Language Models (LLMs)
-- AI Agents
-- Cloud AI Solutions
-- Advanced Machine Learning
 
-🎯 Goal:
-To build intelligent applications that solve real-world problems and create impactful AI-driven solutions.
+- Advanced SQL
+- Power BI and Business Intelligence
+- Statistical Analysis
+- Data Visualization
+- Exploratory Data Analysis (EDA)
+
+🎯 **Goal:** To become a Data Analyst and use data to identify patterns, solve business problems, and support better decision-making.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technical Skills & Tools
 
 ### Programming Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,javascript" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java](https://skillicons.dev/icons?i=python,java)" />
+\</p>
 
-### Frontend Development
+### Data Analysis
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
-</p>
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Exploratory%20Data%20Analysis-0A66C2?style=for-the-badge](https://img.shields.io/badge/Exploratory%20Data%20Analysis-0A66C2?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Statistical%20Analysis-6A11CB?style=for-the-badge](https://img.shields.io/badge/Statistical%20Analysis-6A11CB?style=for-the-badge)"/>
+\</p>
 
 ### Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)"/>
+&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
+\</p>
 
-### Cloud & Development Tools
+### Data Visualization & Reporting
 
-<p>
-  <img src="https://skillicons.dev/icons?i=azure,git,github,vscode" />
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)"/>
+\</p>
 
-### Artificial Intelligence & Machine Learning
+### Tools
 
-<p>
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-FF6F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-0A66C2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-8A2BE2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-FF4081?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LLMs-00C853?style=for-the-badge"/>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)"/>
+\</p>
 
 ---
 
 ## 💻 Featured Projects
 
-### 🤖 WhatsApp AI Website Generator
+### 🌱 Mandi Mitra – Agricultural Market Price Analytics & Forecasting
 
-- Developed an AI-powered website generator using Python, FastAPI, WhatsApp Cloud API, and Gemini/OpenAI APIs.
-- Generates complete responsive websites from user prompts received through WhatsApp.
-- Automates website creation and content generation.
+An end-to-end data analytics project focused on understanding agricultural market price movements and arrivals across Bowenpally and Gudimalkapur markets.
 
-**Tech Stack:** Python, FastAPI, WhatsApp Cloud API, Gemini AI, HTML, CSS, JavaScript
+**Key Activities:**
 
----
+- Data collection and source exploration.
+- Data cleaning, preprocessing, and quality validation.
+- Exploratory Data Analysis (EDA).
+- Historical price trend and seasonal pattern analysis.
+- Market comparison and price volatility analysis.
+- Price-arrival relationship analysis.
+- Time series forecasting using baseline models and ARIMA.
+- Farmer gross revenue, net earnings, and scenario analysis.
+- Excel-based analytical dashboard development.
 
-### 🔐 NNRG Website Using Face Recognition Login System
+**Tech Stack:** Python, Pandas, NumPy, Matplotlib, Seaborn, Statsmodels, Excel, ARIMA.
 
-- Developed a secure Face Recognition Login System for the NRRG website.
-- Built using Python, OpenCV, and Machine Learning.
-- Enables secure and automated user authentication.
-
-**Tech Stack:** Python, OpenCV, Machine Learning
-
----
-
-### ☁️ Azure AI Projects
-
-- Built AI and Machine Learning solutions using Microsoft Azure.
-- Explored Generative AI, Cloud AI Services, and Intelligent Automation.
-- Implemented cloud-based AI applications.
-
-**Tech Stack:** Microsoft Azure, Python, AI/ML
+🔗 **GitHub Repository:** [Mandi Mitra](https://github.com/dharanidevullapally-cell/mandi-mitra)
 
 ---
 
-## 📜 Certifications
+## 📊 Areas of Interest
 
-🏆 Machine Learning for Beginners – Simplilearn | SkillUp
-
-🏆 Artificial Intelligence Fundamentals – IBM SkillsBuild
-
-🏆 Customer Engagement: Problem Solving and Process Controls – IBM SkillsBuild
-
-🏆 Customer Engagement: Communication and Personality Dynamics – IBM SkillsBuild
+- Data Cleaning and Preprocessing
+- Exploratory Data Analysis
+- SQL Querying
+- Statistical Analysis
+- Data Visualization
+- Business Intelligence
+- Dashboard Development
+- Time Series Analysis
+- Data-Driven Decision Making
 
 ---
 
-## 🎓 Internships
+## 📜 Certifications & Learning
 
-### AI-ML Virtual Internship
-
-- AI India Council For Technical Education (AICTE)
-- Edu Skills
+- Machine Learning for Beginners – Simplilearn | SkillUp
+- Artificial Intelligence Fundamentals – IBM SkillsBuild
+- Customer Engagement: Problem Solving and Process Controls – IBM SkillsBuild
+- Customer Engagement: Communication and Personality Dynamics – IBM SkillsBuild
 
 ---
 
 ## 🏅 Achievements
 
-✔ Introduction to Generative AI Badge – Google Cloud Skills Boost
+✔ Participated in Business Idea at a National-Level Management Fest.
 
-✔ Introduction to Large Language Models Badge – Google Cloud Skills Boost
-
-✔ Introduction to Responsible AI Badge – Google Cloud Skills Boost
-
-✔ Applying AI Principles with Google Cloud Badge – Google Cloud Skills Boost
-
-✔ Prompt Design in Vertex AI Skill Badge – Google Cloud Skills Boost
-
-✔ Participated in Business Idea at National Level Management Fest
-
-✔ Participated in Code Mania & Idea 2 App at National-Level Technical Symposium
+✔ Participated in Code Mania and Idea 2 App at a National-Level Technical Symposium.
 
 ---
 
 ## 🎯 Current Focus
 
-- Artificial Intelligence
-- Machine Learning
-- Deep Learning
-- Generative AI
-- Large Language Models (LLMs)
-- Microsoft Azure
-- Full Stack Development
+- Improving Python for Data Analysis.
+- Strengthening SQL and database querying skills.
+- Practicing Excel for data analysis and reporting.
+- Learning Power BI and dashboard development.
+- Building real-world data analytics projects.
+- Improving statistical and business analysis skills.
 
 ---
 
 ## 🌐 Connect With Me
 
-<p align="left">
-<a href="https://www.linkedin.com/in/dharani-devullapally-51b816367/" target="_blank">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
+\<p align="left">   \<a href="[https://www.linkedin.com/in/dharani-devullapally-51b816367/](https://www.linkedin.com/in/dharani-devullapally-51b816367/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=linkedin](https://skillicons.dev/icons?i=linkedin)"/>   \</a>
 
-<a href="mailto:dharanidevullapally@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+&#x20; \<a href="mailto\:dharanidevullapally\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a>
 
-<a href="https://github.com/dharanidevullapally-cell">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-</p>
+&#x20; \<a href="[https://github.com/dharanidevullapally-cell](https://github.com/dharanidevullapally-cell)">
+&#x20;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)"/>
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 💡 Quote
 
-> "Transforming Ideas into Intelligent Solutions through AI and Innovation."
+> "Turning raw data into meaningful insights and better decisions."
 
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,100:0A66C2&height=120&section=footer"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,100:0A66C2&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6A11CB,100:0A66C2\&height=120\&section=footer)"/>
+\</p>
